@@ -49,7 +49,7 @@ No setup is needed.
 
 1. **Download or clone** the repository:
    ```bash
-   git clone https://github.com/YOUR-USERNAME/task-manager.git
+   git clone https://github.com/habtuna24/Task-manager.git
    ```
 2. **Open the folder** and double-click `index.html`.
 
@@ -81,7 +81,7 @@ task-manager/
 
 ## 👤 Author
 
-**Your Name**
+**Habtamu Teklehaymanot**
 GitHub: [@habtuna24](https://github.com/habtuna24)
 
 ---
